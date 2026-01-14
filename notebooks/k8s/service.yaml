@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lifeexp-api-svc
+spec:
+  type: LoadBalancer
+  selector:
+    app: lifeexp-api
+  ports:
+    - port: 80
+      targetPort: 5000

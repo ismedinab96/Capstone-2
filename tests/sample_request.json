@@ -1,0 +1,8 @@
+{
+  "model_type": "sklearn",
+  "features": {
+    "Country": "Bolivia",
+    "Year": 2014,
+    "Status": "Developing"
+  }
+}
